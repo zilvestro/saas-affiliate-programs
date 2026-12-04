@@ -82,6 +82,7 @@ A comprehensive collection of high-quality SaaS affiliate programs, carefully or
 | Cloudways   | Managed cloud hosting           | https://www.cloudways.com/en/web-hosting-affiliate-program.php | Up to $125 or 7% lifetime |
 | SITE123     | Simple website builder          | https://www.site123.com/affiliates                             | Up to $240 per sale       |
 | Podia       | Digital product website builder | https://www.podia.com/affiliates                               | 30% lifetime recurring    |
+| BrixCanvas  | 100% of the first paid month, then 20% in months 2–12. AI website builder with built-in bookings and online stores. | https://brixcanvas.com/affiliates | 100% of the first paid month, then 20% in months 2–12 on eligible subscription revenue. [Official terms](https://brixcanvas.com/affiliates/terms) |
 
 ## 📊 Analytics & Business Intelligence
 
