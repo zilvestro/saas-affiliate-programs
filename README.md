@@ -72,6 +72,7 @@ A comprehensive collection of high-quality SaaS affiliate programs, carefully or
 | Bannerbear | Auto-generate visuals   | https://www.bannerbear.com/affiliate/                         | 30% lifetime recurring              |
 | FlexClip   | Online video editor     | https://www.flexclip.com/affiliates.html                      | Competitive commission rates        |
 | Remove.bg  | Background removal tool | https://www.remove.bg/affiliate                               | 30% commission, 60-day cookie       |
+| DanceLogo | Browser-based logo animation | https://dancelogo.com/affiliates/ | 50% once on a new customer’s first eligible 1-Year Access pass |
 
 ## 🌐 Website Building & Hosting
 
