@@ -156,6 +156,7 @@ A comprehensive collection of high-quality SaaS affiliate programs, carefully or
 | BigCommerce | E-commerce platform       | https://www.bigcommerce.com/affiliates | Commission + top performer bonus |
 | Recapture   | Cart abandonment recovery | https://recapture.firstpromoter.com/   | 20% lifetime recurring           |
 | WhatSales   | E-commerce profitability  | https://affiliate.whatsales.io/        | 30% recurring for 12 months      |
+| Crisplo | Browser-local US tariff audit, EU EPR/PPWR, Shopify CSV preflight & ADA/WCAG compliance suite (7 products) | https://crisplo.com/partners | 30% recurring on all renewals + 30% one-time packs, 30-day cookie (Freemius) |
 
 ## 🎙️ Media & Content Creation
 
