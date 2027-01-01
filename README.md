@@ -44,6 +44,7 @@ A comprehensive collection of high-quality SaaS affiliate programs, carefully or
 | PureVPN        | VPN service provider                          | https://www.purevpn.com/affiliates                                                                      | Up to 40% recurring commission           |
 | Astra Security | Pentest Platform & Website Protection         | https://www.getastra.com/affiliate-program                                                              | 25% recurring commission                 |
 | Trust Swiftly  | Identity verification platform                | https://trustswiftly.com/affiliate-program/                                                             | 25% lifetime recurring commission        |
+| Mario Belmonte Consulting Group (MB Global Marketplace) | 5 B2B software products (€79–€34,000): AEGIS INFINITY Defense (local AI DLP), AccessTrace Forge (WCAG/PDF/UA), QuoteTrace Forge (quoting audit), EUDR Express (EU deforestation), MB Global Autopublisher (directory automation) | https://mb-global-marketplace-commercial.pages.dev/afiliados.html?lang=en | 30% standard on eligible net autonomous sales (€23.70–€10,200); Stripe (`client_reference_id`) & Payhip (30-day cookie) Net-30 PayPal by vendor; Gumroad paid directly by Gumroad; manual approval |
 
 ## 🎯 Marketing Tools
 
